@@ -1,0 +1,85 @@
+body{
+	text-align: center;
+	color: #000033;
+	height: 100vh;
+	margin: 0;
+	background: linear-gradient(#a494b3, #383470);
+}
+p{
+	text-align: center;
+	color: #0e0c2e;
+	font-family: "Times New Roman", Times, serif;
+}
+dt{
+	text-align: center;
+	font-weight: bold;
+	font-size: 20px;
+}
+dd{
+	text-align: center;
+	font-style: italic;
+	font-size: 16px;
+}
+h1{
+	text-align: center;	
+	color: #0e0c2e;
+	font-family: "Times New Roman", Times, serif;
+}
+h2{
+	text-align: center;	
+	color: #0e0c2e;
+	font-family: "Times New Roman", Times, serif;
+}
+h3{
+	text-align: center;	
+	color: #0e0c2e;
+	font-family: "Times New Roman", Times, serif;
+}
+.list{
+	text-align: center;
+	font-weight: bold;
+	font-size: 20px;
+}
+table, td{
+	text-align: center;
+	border: 1px solid black;
+}
+th{
+	text-align: center;
+	border: 1px solid black;
+	font-size: 24px;	
+}
+footer{
+	text-align: center;	
+	color: #FFFFFF;
+	font-family: "Times New Roman", Times, serif;
+}
+a:link{
+	color: #99507C;
+}
+a:visited{
+	color: #99507C;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333333;
+}
+
+ul li{
+  float: left;
+}
+
+ul li a{
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover{
+  background-color: #111111;
+}
